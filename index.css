@@ -1,0 +1,86 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,
+body{
+    margin:0;
+    padding:0;
+    font-family:'Anton', sans-serif;
+    background:#adadad;
+}
+
+.hero{
+    min-height:100vh;
+    background:#adadad;
+    position:relative;
+}
+
+.hero::before{
+    content:"";
+    position:absolute;
+    top:18px;
+    left:30px;
+
+    width:950px;
+    height:20px;
+
+    background:#8c8c8c;
+}
+
+.title{
+    position:absolute;
+    z-index:2;
+}
+
+.multitud{
+    position:relative;
+    z-index:10;
+}
+
+.celebra{
+    color:white;
+    font-size:20vw;
+    line-height:1.2;
+    letter-spacing: 1px;
+}
+
+.cion{
+    color:white;
+    font-size: 13vw;
+    line-height:1;
+    letter-spacing: 1px;
+}
+
+
+.dots{
+    position:absolute;
+    top:15px;
+    right:25px;
+
+    width:360px;
+    height:180px;
+
+    background-image:
+        radial-gradient(
+            rgba(255,255,255,0.8) 5px,
+            transparent 5px
+        );
+
+    background-size:20px 20px;
+}
+
+.espaciador{
+    height:200px;
+}
+
+.multitud{
+    width:95%;
+    height:auto;
+
+    display:block;
+
+    margin:-200px auto 20px auto;
+}
